@@ -168,7 +168,7 @@ nav a.cost{display:inline;font-size:.95rem;font-weight:700}
 <section class="how" id="jak"><div class="wrap">
 <h2>Jak to wygląda</h2>
 <ol>
-<li><div><h3>Opisz, co jest do zrobienia</h3><p>Podaj dzielnicę, zakres prac i dogodny termin.</p></div></li>
+<li><div><h3>Opisz, co jest do zrobienia</h3><p>Podaj dzielnicę lub miejscowość, zakres prac i dogodny termin.</p></div></li>
 <li><div><h3>Sprawdzamy dostępność</h3><p>Kontaktujemy się z firmami, które obsługują Twoją okolicę.</p></div></li>
 <li><div><h3>Potwierdzasz cenę i termin</h3><p>Dostępny wykonawca przesyła ofertę. Dopiero jej przyjęcie oznacza zamówienie.</p></div></li>
 <li><div><h3>Ładnie ogarnięte!</h3><p>W ustalonym terminie przyjeżdża osoba lub zespół. Za sprzątanie płacisz bezpośrednio wykonawcy.</p></div></li></ol>
@@ -177,7 +177,7 @@ nav a.cost{display:inline;font-size:.95rem;font-weight:700}
 <section class="area"><div class="wrap">
 <h2>Łódź i okolice</h2>
 <div class="names"><span>Bałuty</span><span>Górna</span><span>Polesie</span><span>Śródmieście</span><span>Widzew</span></div>
-<p>Poza Łodzią? W polu „Dzielnica” wybierz „Inna” i podaj miejscowość w uwagach. Sprawdzimy dostępność.</p>
+<p>Potrzebujesz sprzątania poza Łodzią? Wybierz „Okolice Łodzi” i wpisz miejscowość. Sprawdzimy dostępność i koszt dojazdu.</p>
 </div></section>
 
 <section class="contact" id="kontakt"><div class="wrap">
@@ -187,8 +187,9 @@ nav a.cost{display:inline;font-size:.95rem;font-weight:700}
 <p class="fine">Zapytanie jest bezpłatne i nie stanowi zamówienia. Ładnie Ogarnięte organizuje kontakt. Niezależny wykonawca wycenia i realizuje sprzątanie. Z nim zawierasz umowę i jemu płacisz. <a href="/regulamin/#warunki" target="_blank" rel="noopener">Warunki usług</a></p>
 <label>Rodzaj sprzątania<select name="service">
 <option value="dom">Mieszkanie lub dom</option><option value="generalne">Generalne</option><option value="przeprowadzka">Przed lub po przeprowadzce</option><option value="biuro">Biuro lub lokal</option><option value="okna">Mycie okien</option><option value="remont">Po remoncie</option><option value="najem">Apartament na wynajem</option><option value="inne">Inne prace</option></select></label>
-<div class="row2"><label>Dzielnica<select name="area" required><option value="">Wybierz</option><option>Bałuty</option><option>Górna</option><option>Polesie</option><option>Śródmieście</option><option>Widzew</option><option>Inna</option></select></label>
+<div class="row2"><label>Lokalizacja<select name="area" required><option value="">Wybierz</option><option>Łódź – Bałuty</option><option>Łódź – Górna</option><option>Łódź – Polesie</option><option>Łódź – Śródmieście</option><option>Łódź – Widzew</option><option value="outside">Okolice Łodzi</option></select></label>
 <label>Częstotliwość<select name="frequency"><option>Jednorazowo</option><option>Co tydzień</option><option>Co dwa tygodnie</option><option>Inny rytm do ustalenia</option></select></label></div>
+<label id="townField" hidden>Miejscowość<input name="town" autocomplete="address-level2" placeholder="Np. Zgierz, Pabianice, Aleksandrów Łódzki" maxlength="90" disabled></label>
 <div class="dynamic" data-for="dom generalne przeprowadzka biuro remont najem">
 <label>Metraż (m²)<input name="size" type="number" min="1" step="any" required></label></div>
 <div class="dynamic" data-for="dom generalne przeprowadzka najem">
@@ -205,7 +206,7 @@ nav a.cost{display:inline;font-size:.95rem;font-weight:700}
 <div class="dynamic" data-for="najem"><label>Liczba łóżek<input name="beds" type="number" min="0" required></label><label>Wymiana pościeli<select name="linen"><option>Tak</option><option>Nie</option></select></label></div>
 <div class="dynamic" data-for="inne"><label>Jakie prace są potrzebne?<input name="other" maxlength="150" required></label></div>
 <label>Preferowany termin (opcjonalnie)<input name="date" type="date"></label>
-<label>Uwagi (opcjonalnie)<textarea name="notes" maxlength="400" placeholder="Bez dokładnego adresu i kodów dostępu"></textarea></label>
+<label>Uwagi (opcjonalnie)<textarea name="notes" maxlength="400" placeholder="Np. Najbardziej zależy mi na dokładnym umyciu kuchni."></textarea></label>
 <div class="row2"><label>Imię<input name="first" autocomplete="given-name" maxlength="50" required></label>
 <label>Telefon<input name="phone" type="tel" autocomplete="tel" maxlength="24" required></label></div>
 <label>E-mail<input name="email" type="email" autocomplete="email" maxlength="120" required></label>
@@ -243,8 +244,10 @@ function update(){
     block.hidden = !block.dataset.for.split(' ').includes(fields.service.value);
     block.querySelectorAll('input,select').forEach(input => input.disabled = block.hidden);
   }
-  fields.notes.required = fields.area.value === 'Inna';
-  fields.notes.parentElement.firstChild.textContent = fields.notes.required ? 'Miejscowość i uwagi' : 'Uwagi (opcjonalnie)';
+  const outside = fields.area.value === 'outside';
+  el('townField').hidden = !outside;
+  fields.town.disabled = !outside;
+  fields.town.required = outside;
 }
 document.querySelectorAll('[data-price]').forEach(link=>link.addEventListener('click',event=>{
   if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey||form.hidden) return;
