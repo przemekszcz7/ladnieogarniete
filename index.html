@@ -123,11 +123,13 @@ nav a.cost{display:inline;font-size:.95rem;font-weight:700}
 @media(max-width:56.99rem){nav a.l:not(.cost){display:none}nav{gap:.8rem}}
 @media(max-width:35rem){.prices li a{align-items:flex-start;flex-direction:column;gap:.45rem}.brand{max-width:9rem}nav{gap:.65rem}header .wrap{gap:.4rem}header .btn{font-size:.87rem;padding:.45rem .65rem}}
 @media(max-width:23rem){header .brand img{display:none}header .brand{max-width:5.8rem}}
+.faq .wrap{max-width:48rem}.faq details{border-bottom:1px solid #a3b8a4}.faq summary{cursor:pointer;font-weight:700;padding:1rem 0}.faq p{line-height:1.65;margin:0 0 1.3rem}.jump{display:block;scroll-margin-top:5rem}
 </style>
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 </head>
 <body>
 <header><div class="wrap">
-<a class="brand" href="#top"><img src="/favicon.png" alt="" width="40" height="40">Ładnie Ogarnięte</a>
+<a class="brand" href="#top"><img src="/favicon.png" alt="Uśmiechnięta gwiazdka" aria-hidden="true" width="40" height="40">Ładnie Ogarnięte</a>
 <nav aria-label="Główna"><a class="l cost" href="/#cennik">Cennik</a><a class="l" href="#uslugi">Usługi</a><a class="l" href="#jak">Jak działamy</a><a class="l" href="#kontakt">Kontakt</a><a class="btn" href="tel:+48661552316">Zadzwoń</a></nav>
 </div></header>
 
@@ -136,7 +138,7 @@ nav a.cost{display:inline;font-size:.95rem;font-weight:700}
 <div>
 <p class="eyebrow">Wracasz do domu, a tu już czysto.</p>
 <h1>Sprzątanie w Łodzi i okolicach</h1>
-<p class="lead">Potrzebujesz regularnego sprzątania mieszkania, porządków w biurze po godzinach lub mycia okien po remoncie? Powiedz nam, czego potrzebujesz. Zorganizujemy sprzątanie.</p><p class="role">Sprzątanie realizuje niezależna firma, z którą zawierasz umowę i której płacisz. Za organizację nie pobieramy od Ciebie opłat.</p>
+<p class="lead">Ładnie Ogarnięte organizuje sprzątanie w Łodzi i okolicach. Opisz, czego potrzebujesz w domu lub biurze, a my sprawdzimy dostępność wykonawcy.</p><p class="role">Sprzątanie realizuje niezależna firma, z którą zawierasz umowę i której płacisz. Za organizację nie pobieramy od Ciebie opłat.</p>
 <div class="acts"><a class="btn" href="#kontakt">Poproś o wycenę</a><a class="btn alt" href="#cennik">Zobacz cennik</a><a class="btn alt" href="tel:+48661552316">661 552 316</a></div>
 </div>
 <div class="mascot" aria-hidden="true">
@@ -160,10 +162,10 @@ nav a.cost{display:inline;font-size:.95rem;font-weight:700}
 
 <section id="cennik" aria-labelledby="prices-title"><div class="wrap prices">
 <div><p class="eyebrow">Łódź · orientacyjny cennik</p><h2 id="prices-title">Ile kosztuje sprzątanie?</h2>
-<p>To przykładowe ceny rynkowe w Łodzi. Wybierz usługę, żeby przejść do bezpłatnej wyceny.</p>
+<p>Orientacyjny cennik pomoże Ci oszacować budżet na podstawie stawek rynkowych w Łodzi. Indywidualna wycena jest bezpłatna. Wybierz usługę z listy, aby uzupełnić formularz.</p>
 <p class="small">Na cenę wpływają stan lokalu, zakres prac, częstotliwość wizyt i dojazd. Wykonawca poda ostateczną kwotę wraz z ewentualnymi dopłatami przed zamówieniem.</p>
-<a class="btn" href="#kontakt">Poproś o wycenę</a></div>
-<div><ul><li><a data-price href="/?usluga=dom#kontakt"><span>Mieszkanie do 50 m²<small>Standardowe porządki, jedna wizyta</small></span><strong>180–280 zł <span aria-hidden="true">↗</span></strong></a></li><li><a data-price href="/?usluga=dom#kontakt"><span>Mieszkanie lub dom, ponad 50 m² do 80 m²<small>Standardowe porządki, jedna wizyta</small></span><strong>280–450 zł <span aria-hidden="true">↗</span></strong></a></li><li><a data-price href="/?usluga=generalne#kontakt"><span>Sprzątanie generalne<small>Z wnętrzami szafek i sprzętów AGD</small></span><strong>380–650 zł <span aria-hidden="true">↗</span></strong></a></li><li><a data-price href="/?usluga=remont#kontakt"><span>Po remoncie<small>Odpylanie i doczyszczanie powierzchni</small></span><strong>8–15 zł/m² <span aria-hidden="true">↗</span></strong></a></li><li><a data-price href="/?usluga=okna#kontakt"><span>Mycie okien<small>Za skrzydło, z ramą i parapetem</small></span><strong>35–60 zł <span aria-hidden="true">↗</span></strong></a></li><li><a data-price href="/?usluga=biuro#kontakt"><span>Biura i lokale<small>Według metrażu i liczby wizyt</small></span><strong>Indywidualnie <span aria-hidden="true">↗</span></strong></a></li></ul>
+<a class="btn" href="#kontakt">Zapytaj o dokładną cenę</a></div>
+<div><ul><li><a data-price href="/#wycena-dom"><span>Mieszkanie do 50 m²<small>Standardowe porządki, jedna wizyta</small></span><strong>180–280 zł <span aria-hidden="true">↗</span></strong></a></li><li><a data-price href="/#wycena-dom"><span>Mieszkanie lub dom, ponad 50 m² do 80 m²<small>Standardowe porządki, jedna wizyta</small></span><strong>280–450 zł <span aria-hidden="true">↗</span></strong></a></li><li><a data-price href="/#wycena-generalne"><span>Sprzątanie generalne<small>Z wnętrzami szafek i sprzętów AGD</small></span><strong>380–650 zł <span aria-hidden="true">↗</span></strong></a></li><li><a data-price href="/#wycena-remont"><span>Po remoncie<small>Odpylanie i doczyszczanie powierzchni</small></span><strong>8–15 zł/m² <span aria-hidden="true">↗</span></strong></a></li><li><a data-price href="/#wycena-okna"><span>Mycie okien<small>Za skrzydło, z ramą i parapetem</small></span><strong>35–60 zł <span aria-hidden="true">↗</span></strong></a></li><li><a data-price href="/#wycena-biuro"><span>Biura i lokale<small>Według metrażu i liczby wizyt</small></span><strong>Indywidualnie <span aria-hidden="true">↗</span></strong></a></li></ul>
 <p class="small">Punktem odniesienia jest <a href="https://blisco.pl/sprzatanie-mieszkan/lodz/">zestawienie stawek dla Łodzi w serwisie Blisco</a>. Podane kwoty nie gwarantują dostępności usługi w tej cenie.</p></div></div></section>
 <section class="how" id="jak"><div class="wrap">
 <h2>Jak to wygląda</h2>
@@ -180,11 +182,11 @@ nav a.cost{display:inline;font-size:.95rem;font-weight:700}
 <p>Potrzebujesz sprzątania poza Łodzią? Wybierz „Okolice Łodzi” i wpisz miejscowość. Sprawdzimy dostępność i koszt dojazdu.</p>
 </div></section>
 
-<section class="contact" id="kontakt"><div class="wrap">
+<span class="jump" id="wycena-dom"></span><span class="jump" id="wycena-generalne"></span><span class="jump" id="wycena-okna"></span><span class="jump" id="wycena-remont"></span><span class="jump" id="wycena-biuro"></span><section class="contact" id="kontakt"><div class="wrap">
 <div>
 <h2>Poproś o wycenę</h2>
 <form id="f" method="post" style="margin-top:2rem">
-<p class="fine">Zapytanie jest bezpłatne i nie stanowi zamówienia. Ładnie Ogarnięte organizuje kontakt. Niezależny wykonawca wycenia i realizuje sprzątanie. Z nim zawierasz umowę i jemu płacisz. <a href="/regulamin/#warunki" target="_blank" rel="noopener">Warunki usług</a></p>
+<p class="fine">Zapytanie jest bezpłatne i nie stanowi zamówienia. Ładnie Ogarnięte organizuje kontakt. Niezależny wykonawca wycenia i realizuje sprzątanie. Z nim zawierasz umowę i jemu płacisz. <a href="/regulamin/#warunki" target="_blank" rel="noopener">Sprawdź warunki sprzątania</a></p>
 <label>Rodzaj sprzątania<select name="service">
 <option value="dom">Mieszkanie lub dom</option><option value="generalne">Generalne</option><option value="przeprowadzka">Przed lub po przeprowadzce</option><option value="biuro">Biuro lub lokal</option><option value="okna">Mycie okien</option><option value="remont">Po remoncie</option><option value="najem">Apartament na wynajem</option><option value="inne">Inne prace</option></select></label>
 <div class="row2"><label>Lokalizacja<select name="area" required><option value="">Wybierz</option><option>Łódź – Bałuty</option><option>Łódź – Górna</option><option>Łódź – Polesie</option><option>Łódź – Śródmieście</option><option>Łódź – Widzew</option><option value="outside">Okolice Łodzi</option></select></label>
@@ -222,19 +224,37 @@ nav a.cost{display:inline;font-size:.95rem;font-weight:700}
 <div id="ok" role="status" hidden></div>
 </div>
 <div class="det">
-<div><h3>Telefon</h3><a href="tel:+48661552316">661 552 316</a></div>
+<div><h3>Telefon</h3><a href="tel:+48661552316">+48 661 552 316</a></div>
 <div><h3>E-mail</h3><a href="mailto:kontakt@ladnieogarniete.pl" style="font-size:1.25rem">kontakt@ladnieogarniete.pl</a></div>
-<div><h3>WhatsApp</h3><a href="https://wa.me/48661552316" rel="noopener">661 552 316</a></div>
+<div><h3>WhatsApp</h3><a href="https://wa.me/48661552316" rel="noopener">Napisz na WhatsApp</a></div>
 <div><h3>Dostępność</h3><p>Zapytania przyjmujemy przez całą dobę. Odpowiadamy codziennie od 8:00 do 20:00.</p></div>
 </div>
 </div></section>
+<section class="faq"><div class="wrap">
+<h2>O co warto zapytać przed sprzątaniem?</h2>
+<p>Jeśli masz już wybrany termin, podaj też drugi dzień, który Ci odpowiada. Przy krótkim czasie do przeprowadzki lub oddania kluczy zaznacz, do której godziny mieszkanie musi być gotowe.</p>
+<details><summary>Co obejmuje standardowe sprzątanie mieszkania?</summary><p>Przy regularnych porządkach zwykle chodzi o odkurzenie i umycie podłóg, wytarcie kurzu z dostępnych powierzchni oraz posprzątanie kuchni i łazienki. Jeśli zależy Ci na umyciu piekarnika w środku, wyczyszczeniu fug lub zmianie pościeli, wymień te prace w zapytaniu. Przed przyjęciem oferty sprawdź, czy wykonawca uwzględnił je w cenie.</p></details>
+<details><summary>Kiedy wybrać sprzątanie generalne?</summary><p>Wybierz je, gdy chcesz dotrzeć również do miejsc pomijanych podczas codziennych porządków, takich jak listwy przypodłogowe, górne powierzchnie szaf i przestrzeń za meblami. Napisz, które miejsca są dla Ciebie najważniejsze i czy trzeba będzie przesuwać ciężkie sprzęty. Jeśli mieszkanie stoi puste po wyprowadzce, warto dopisać, czy szafki i lodówka są już opróżnione.</p></details>
+<details><summary>Jak opisać mieszkanie, żeby otrzymać dokładniejszą wycenę?</summary><p>Wystarczy kilka konkretów. Przykładowe zapytanie może brzmieć tak — „Widzew, 52 m², dwa pokoje, kuchnia i jedna łazienka z prysznicem. Mamy psa, więc zależy mi na dokładnym odkurzeniu dywanu. Proszę o wycenę pierwszej wizyty i kolejnych co dwa tygodnie, najlepiej w piątki rano”.</p></details>
+<details><summary>Jak policzyć okna do mycia?</summary><p>Podaj liczbę skrzydeł i zaznacz, które z nich są balkonowe lub nieotwierane. Jeśli w salonie masz duże przeszklenie, dopisz jego przybliżoną szerokość i wysokość. Wspomnij też o roletach, moskitierach lub śladach kleju na ramach, jeśli chcesz uwzględnić ich czyszczenie w wycenie.</p></details>
+<details><summary>Czy po remoncie wystarczy podać metraż?</summary><p>Po samym malowaniu zakres prac może być znacznie mniejszy niż po szlifowaniu ścian i układaniu płytek. Napisz, czy pył osiadł także wewnątrz mebli, czy na podłodze zostały ślady farby oraz czy w lokalu nadal trwają prace. Wywóz gruzu i odpadów budowlanych wymaga osobnego uzgodnienia.</p></details>
+<details><summary>Kto zapewnia środki czystości i odkurzacz?</summary><p>Ustal to z wykonawcą przed wizytą. Jeśli na miejscu nie ma odkurzacza, mopa albo dostępu do bieżącej wody, daj znać już w formularzu. Warto też uprzedzić o olejowanej podłodze, kamiennym blacie lub innych powierzchniach, które wymagają specjalnej pielęgnacji.</p></details>
+<details><summary>Co podać przy regularnym sprzątaniu biura?</summary><p>Oprócz powierzchni lokalu podaj liczbę stanowisk, toalet i aneksów kuchennych oraz preferowane dni wizyt. Jeśli biuro jest czynne do późna, zaznacz, kiedy można wejść do środka i które pomieszczenia muszą pozostać dostępne dla pracowników podczas sprzątania.</p></details>
+</div></section>
 </main>
-<footer><div class="wrap"><span>© Ładnie Ogarnięte<br>Operator: Przemysław Szczepański · Zielna 13, Kutno<br><a href="mailto:kontakt@ladnieogarniete.pl">kontakt@ladnieogarniete.pl</a> · <a href="tel:+48661552316">661 552 316</a></span><span><a href="/regulamin/">Regulamin</a> · <a href="/regulamin/#warunki">Warunki usług</a><br><a href="/polityka-prywatnosci/">Prywatność</a> · <a href="/polityka-prywatnosci/#cookies">Cookies</a></span></div></footer>
+<footer><div class="wrap"><span>© Ładnie Ogarnięte<br>Operator: Przemysław Szczepański · Zielna 13, Kutno<br><a href="mailto:kontakt@ladnieogarniete.pl">Napisz e-mail</a> · <a href="tel:+48661552316">Tel. 661 552 316</a></span><span><a href="/regulamin/">Regulamin</a> · <a href="/regulamin/#warunki">Warunki usług</a><br><a href="/polityka-prywatnosci/">Prywatność</a> · <a href="/polityka-prywatnosci/#cookies">Cookies</a></span></div></footer>
 <script>
 const ENDPOINT = 'https://formspree.io/f/xaejpnwp';
 const el = id => document.getElementById(id);
 const form = el('f'), fields = form.elements, button = form.querySelector('button');
-const service = new URLSearchParams(location.search).get('usluga');
+const selectedService=()=> (location.hash||'').match(/^#wycena-(\w+)$/)?.[1];
+window.addEventListener('hashchange',()=>{
+ const choice=selectedService();
+ if(choice && [...fields.service.options].some(o=>o.value===choice)){
+ fields.service.value=choice;update();
+ }
+});
+const service = selectedService() || new URLSearchParams(location.search).get('usluga');
 if ([...fields.service.options].some(o => o.value === service)) {
   fields.service.value = service;
 
@@ -252,7 +272,7 @@ function update(){
 document.querySelectorAll('[data-price]').forEach(link=>link.addEventListener('click',event=>{
   if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey||form.hidden) return;
   event.preventDefault();
-  fields.service.value=new URL(link.href).searchParams.get('usluga');
+  fields.service.value=link.hash.slice(8);
   update();
   location.hash='kontakt';
   fields.service.focus({preventScroll:true});
